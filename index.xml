@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Skincare Formulation Blog 🧪</title>
+    <link>https://fareloz-blog.github.io/</link>
+    <description>Recent content on Skincare Formulation Blog 🧪</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <copyright>© 2026 fareloz</copyright>
+    <lastBuildDate>Tue, 28 May 2024 12:35:53 +0300</lastBuildDate><atom:link href="https://fareloz-blog.github.io/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Formulation guidelines for Salicylic Acid 2% serum</title>
+      <link>https://fareloz-blog.github.io/posts/salicylic-acid-guidelines/</link>
+      <pubDate>Tue, 28 May 2024 12:35:53 +0300</pubDate>
+      
+      <guid>https://fareloz-blog.github.io/posts/salicylic-acid-guidelines/</guid>
+      <description>A practical, research-based guide to formulating a stable 2% Salicylic Acid serum, covering solubility, pH, solvent selection, buffering, and complete example formulations.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://fareloz-blog.github.io/posts/salicylic-acid-guidelines/cover.webp" />
+    </item>
+    
+  </channel>
+</rss>
